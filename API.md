@@ -30,5 +30,20 @@ GET /api/v1/addresses
 | `Authorization` | `string` | Bearer {{token}} | **Required**. Your bearer authentication token |
 <br/>
 
+## Auth routes
+
+Bellow the `auth` route list:
+
+| METHOD    | URI                 | NAME          |
+| --------- | ------------------- | ------------- |
+| GET HEAD  | /users              | users.index   |
+| POST      | /users              | users.store   |
+| GET HEAD  | /users/{id}         | users.show    |
+| PUT PATCH | /users/{id}         | users.update  |
+| DELETE    | /users/{id}         | users.destroy |
+| PUT PATCH | /users/{id}/approve | users.approve |
+| PUT PATCH | /users/{id}/block   | users.block   |
+<br/>
+
 ## Authorization (ACL)
 The authorization is checked automatically in all named routes, according to defined in role permissions.
