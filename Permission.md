@@ -3,7 +3,7 @@ Permission has the following structure:
 ```text
 {
   id                  : bigInt
-  name                : string|unique
+  name                : string
   model        : string
   description         : string
   timestamps            : timestamps
