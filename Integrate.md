@@ -1,3 +1,4 @@
+Integrate is an option to integrate the guardian with other applications as a microservice in the same major ecosystem.
 All API routes start with the `/api/v1` prefix.
 
 ## Welcome 
