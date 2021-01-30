@@ -1,4 +1,4 @@
-All API routes start with the `/api/v1` prefix.
+The API is a backend that can power your single-page application (SPA). All API routes start with the `/api/v1` prefix, where `v1` is the API version.
 
 ## Welcome 
 This route is used to test the app & see the version
