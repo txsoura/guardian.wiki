@@ -1,11 +1,11 @@
-Integrate is an option to integrate the guardian with other applications as a microservice in the same major ecosystem.
-All API routes start with the `/api/v1` prefix.
+Integrate is an option to integrate the guardian with other applications as a microservice in the same major ecosystem, where the connected applications have total control of guardian resources without restrictions.
+All Integrate routes start with the `/app/token` prefix, where `app` is the registered app prefix in services & `token` is the generated app token in `.env`.
 
 ## Welcome 
 This route is used to test the app & see the version
 
 ```http
-GET /api/v1/
+GET /app/token/
 ```
 
 ### Response
