@@ -27,7 +27,7 @@ GET /api/v1/addresses
 
 |  Header  |   Type   | Value |                        Description                   |
 | :--- |   :---   |  :--- |  :---  |
-| `Locale` | `string` |   pt  | This a option feature, you must provide `en` or `pt` |
+| `Locale` | `string` |   pt  | This is an option feature, you must provide `en`, `es` or `pt` |
 <br/>
 
 ## Responses
