@@ -12,16 +12,16 @@ Welcome to the laravel-guardian wiki!
 
 ## Documentation
 
- [ERR Diagram](https://github.com/txssec/address/wiki/ERR-Diagram)
+ [ERR Diagram](https://github.com/txssec/laravel-guardian/wiki/ERR-Diagram)
 
- [Introduction](https://github.com/txssec/address/wiki/Introduction)
+ [Introduction](https://github.com/txssec/laravel-guardian/wiki/Introduction)
 
- [Authentication](https://github.com/txssec/address/wiki/Authentication)
+ [Authentication](https://github.com/txssec/laravel-guardian/wiki/Authentication)
 
- [ACL](https://github.com/txssec/address/wiki/ACL)
+ [ACL](https://github.com/txssec/laravel-guardian/wiki/ACL)
 
-[User](https://github.com/txssec/address/wiki/User)
+[User](https://github.com/txssec/laravel-guardian/wiki/User)
 
-[Role](https://github.com/txssec/address/wiki/Role)
+[Role](https://github.com/txssec/laravel-guardian/wiki/Role)
 
-[Permission](https://github.com/txssec/address/wiki/Permission)
+[Permission](https://github.com/txssec/laravel-guardian/wiki/Permission)
