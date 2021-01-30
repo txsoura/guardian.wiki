@@ -1,0 +1,31 @@
+All API routes, starts with the `/api/v1` prefix.
+
+## Welcome 
+This route, is used to test the app & see the version
+
+```http
+GET /api/v1/
+```
+
+### Response
+```javascript
+ {
+   "name":"app name",
+   "version":"0.12.11.1",
+   "locale":"pt"
+ }
+```
+<br/>
+
+## Authentication
+
+All private API routes require a bearer token in header.
+
+```http
+GET /api/v1/addresses
+```
+
+|      Header     |   Type   |      Value       |                     Description                |
+|      :---       |   :---   |       :---       |               :---                             |
+| `Authorization` | `string` | Bearer {{token}} | **Required**. Your bearer authentication token |
+<br/>
