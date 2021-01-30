@@ -16,6 +16,10 @@ Welcome to the laravel-guardian wiki!
 
  [Introduction](https://github.com/txssec/address/wiki/Introduction)
 
+ [Authentication](https://github.com/txssec/address/wiki/Authentication)
+
+ [ACL](https://github.com/txssec/address/wiki/ACL)
+
 [User](https://github.com/txssec/address/wiki/User)
 
 [Role](https://github.com/txssec/address/wiki/Role)
