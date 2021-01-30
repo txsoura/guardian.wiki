@@ -1,7 +1,7 @@
-All API routes, starts with the `/api/v1` prefix.
+All API routes start with the `/api/v1` prefix.
 
 ## Welcome 
-This route, is used to test the app & see the version
+This route is used to test the app & see the version
 
 ```http
 GET /api/v1/
@@ -19,7 +19,7 @@ GET /api/v1/
 
 ## Authentication
 
-All private API routes require a bearer token in header.
+All private API routes require a bearer token in the header.
 
 ```http
 GET /api/v1/addresses
@@ -29,3 +29,6 @@ GET /api/v1/addresses
 |      :---       |   :---   |       :---       |               :---                             |
 | `Authorization` | `string` | Bearer {{token}} | **Required**. Your bearer authentication token |
 <br/>
+
+## Authorization (ACL)
+The authorization is checked automatically in all named routes, according to defined in role permissions.
