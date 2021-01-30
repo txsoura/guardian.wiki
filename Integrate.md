@@ -18,18 +18,23 @@ GET /app/token/
 ```
 <br/>
 
-## Authentication
+## Configure app
+To integrate guardian with another app, first you must create a prefix of the application you want to integrate. 
 
-All private API routes require a bearer token in the header.
+> **Ex:** If my app name is `todo`, my prefix can be `tdo`
 
-```http
-GET /api/v1/addresses
+Execute the command `php artisan app:key tdo`, after that a key with the name `TDO_KEY` will be generated and added to `.env`. 
+
+After generating the app key, open the services config in:
+ ```http
+ config/services.php
+```
+In services config file, scroll down and add an array, with prefix `tdo` as array name and generated `TDO_KEY` as key, how you ca see bellow:
+```code
+     'tdo' => [
+         'key'     => env('TDO_KEY')
+     ],
+  
 ```
 
-|      Header     |   Type   |      Value       |                     Description                |
-|      :---       |   :---   |       :---       |               :---                             |
-| `Authorization` | `string` | Bearer {{token}} | **Required**. Your bearer authentication token |
-<br/>
-
-## Authorization (ACL)
-The authorization is checked automatically in all named routes, according to defined in role permissions.
+After that it´s done, after that your guardian requests should start with `/tdo/TDO_KEY/`, where `TDO_KEY` must be replaced with the key.
