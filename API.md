@@ -30,7 +30,7 @@ GET /api/v1/addresses
 | `Authorization` | `string` | Bearer {{token}} | **Required**. Your bearer authentication token |
 <br/>
 
-## Auth routes
+### Auth routes
 
 Bellow the `auth` route list:
 
