@@ -9,6 +9,12 @@ Welcome to the guardian wiki!
 > [Issue](https://github.com/txsoura/txsoura/wiki/Issue.md)
 
 ## Documentation
+- Summary
+- Authentication
+- Enums
+- Models
+- ERR Diagram
+
 
  [ERR Diagram](https://github.com/txssec/laravel-guardian/wiki/ERR-Diagram)
 
