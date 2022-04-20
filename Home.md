@@ -1,14 +1,12 @@
-Welcome to the laravel-guardian wiki!
+Welcome to the guardian wiki!
 
-## Guidelines
+## Git Guidelines
 
->Git
+> [Commit](https://github.com/txsoura/txsoura/wiki/Commit.md)
 
->> [Commit](https://github.com/txssec/txssec/blob/master/git/Commit.md)
+> [Branch](https://github.com/txsoura/txsoura/wiki/git/Branch.md)
 
->> [Branch](https://github.com/txssec/txssec/blob/master/git/Branch.md)
-
->> [Issue](https://github.com/txssec/txssec/blob/master/git/Issue.md)
+> [Issue](https://github.com/txsoura/txsoura/wiki/Issue.md)
 
 ## Documentation
 
