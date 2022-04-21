@@ -19,13 +19,21 @@ Welcome to the guardian wiki!
   - [Summary](Summary)
       
   - Authentication
-
       - [Login](Login)
       - [Register](Register)
       - [Two Factor](Two-Factor)
       
-  - [Enums](Services/Guardian/Enums)
+  - Enums
+    - [TwoFactorProvider](TwoFactorProvider)
+    - [UserLang](UserLang)
+    - [UserStatus](UserStatus)
 
-  - [Models](Services/Guardian/Models)
+  - Models
+    - [Access Token](AccessToken)
+    - [Permission](Permission)
+    - [Role](Role)
+    - [Role Permission](RolePermission)
+    - [Two Factor Recovery](TwoFactorRecovery)
+    - [User](User)
 
   - [EER Diagram](ERR-Diagram)
