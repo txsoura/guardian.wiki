@@ -1,13 +1,14 @@
 Permission has the following structure:
 
-```text
+```php
 {
-  id                  : bigInt
-  name                : string
-  model        : string
-  description         : string
-  timestamps            : timestamps
-  softDeletes                :timestamp
+  id: int,
+  name: string,
+  model: string,
+  description: string,
+  created_at: dateTime,
+  updated_at: dateTime,
+  deleted_at: dateTime
 }
 ```
 
@@ -22,3 +23,20 @@ Bellow the `permission` route list:
 | GET HEAD  | /permissions/{id} | permissions.show    |
 | PUT PATCH | /permissions/{id} | permissions.update  |
 | DELETE    | /permissions/{id} | permissions.destroy |
+
+
+
+### Response
+
+```json
+{
+  "id": 1,
+  "name": "permissions.index",
+  "model": "permission",
+  "description": "Show all permissions",
+  "created_at": "2021-03-15T01:35:47.000000Z",
+  "updated_at": "2021-03-15T01:35:47.000000Z",
+  "deleted_at": null
+}
+```
+
