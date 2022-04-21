@@ -22,7 +22,7 @@ Welcome to the guardian wiki!
 
       - [Login](Login)
       - [Register](Register)
-      - [Two Factor](TwoFactor)
+      - [Two Factor](Two-Factor)
       
     - [Enums](Services/Guardian/Enums)
 
