@@ -16,18 +16,16 @@ Welcome to the guardian wiki!
   - [Translation](https://github.com/txsoura/txsoura/wiki/Translation)
   - [Query Param Filters](https://github.com/txsoura/txsoura/wiki/Query-Param-Filters)
 
-    - [Summary](Summary)
+  - [Summary](Summary)
       
-    - Authentication
+  - Authentication
 
       - [Login](Login)
       - [Register](Register)
       - [Two Factor](Two-Factor)
       
-    - [Enums](Services/Guardian/Enums)
+  - [Enums](Services/Guardian/Enums)
 
-    - [Models](Services/Guardian/Models)
+  - [Models](Services/Guardian/Models)
 
-    - ERR Diagram
-
-      - [EER Diagram (view)](Services/Guardian/Guardian.png)
+  - [EER Diagram](ERR-Diagram)
