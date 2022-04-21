@@ -18,11 +18,11 @@ Welcome to the guardian wiki!
 
     - [Summary](Summary)
       
-    - [Authentication](Services/Guardian/Authentication)
+    - Authentication
 
-      - [Login](Services/Guardian/Authentication/Login.md)
-      - [Register](Services/Guardian/Authentication/Register.md)
-      - [Two Factor](Services/Guardian/Authentication/TwoFactor.md)
+      - [Login](Login)
+      - [Register](Register)
+      - [Two Factor](TwoFactor)
       
     - [Enums](Services/Guardian/Enums)
 
