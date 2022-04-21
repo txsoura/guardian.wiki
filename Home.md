@@ -29,11 +29,11 @@ Welcome to the guardian wiki!
     - [UserStatus](UserStatus)
 
   - Models
-    - [Access Token](AccessToken)
+    - [Access Token](Access-Token)
     - [Permission](Permission)
     - [Role](Role)
-    - [Role Permission](RolePermission)
-    - [Two Factor Recovery](TwoFactorRecovery)
+    - [Role Permission](Role-Permission)
+    - [Two Factor Recovery](Two-Factor-Recovery)
     - [User](User)
 
   - [EER Diagram](ERR-Diagram)
